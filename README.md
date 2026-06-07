@@ -1,6 +1,6 @@
 # Hi 👋, I'm Aftabuddin Mallick
 
- B.Tech student passionate about Software Development, Mobile App Development, and Problem Solving.
+ B.Tech student passionate about Software Development, Mobile App Development, and Problem  Solving.
 
  Currently building:
 
